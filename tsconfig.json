@@ -1,0 +1,25 @@
+{
+  "compilerOptions": {
+    "target": "ES2020", /* 目标 JavaScript 版本 */
+    "module": "ESNext", /* 模块系统 */
+    "jsx": "react-jsx", /* 指定 JSX 如何处理 */
+    "strict": true, /* 启用所有严格类型检查选项 */
+    "esModuleInterop": true, /* 启用 CommonJS 和 ES 模块的互操作性 */
+    "skipLibCheck": true, /* 跳过声明文件的类型检查 */
+    "forceConsistentCasingInFileNames": true, /* 强制文件大小写一致 */
+    "moduleResolution": "node", /* 模块解析策略 */
+    "resolveJsonModule": true, /* 允许导入 .json 文件 */
+    "isolatedModules": true, /* 启用隔离模块 (与 Babel 或 ts-loader 配合推荐) */
+    // 输出目录 (Webpack 处理，这里可以不设置)
+    // "outDir": "./dist", 
+    // 根目录
+    "rootDir": "./src"
+  },
+  "include": [
+    "src/**/*.ts",
+    "src/**/*.tsx"
+  ],
+  "exclude": [
+    "node_modules"
+  ]
+}
